@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: invoiceiq
+    name: vouch
     runtime: docker
     plan: free
     dockerfilePath: ./Dockerfile
