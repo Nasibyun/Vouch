@@ -1,0 +1,224 @@
+[
+  {
+    "id": "branch-network",
+    "filename": "branch-network.pdf",
+    "title": "Branch network deployment",
+    "description": "Two matched installation lines and separately stated tax.",
+    "scenario": "happy_path",
+    "sequence": 1,
+    "download_url": "/api/fixtures/branch-network/download",
+    "expected_decision": "APPROVED",
+    "prerequisites": []
+  },
+  {
+    "id": "duplicate-original",
+    "filename": "duplicate-original.pdf",
+    "title": "Valve shipment original",
+    "description": "The same supplier invoice number, date and financial terms appear in two different layouts.",
+    "scenario": "duplicate",
+    "sequence": 1,
+    "download_url": "/api/fixtures/duplicate-original/download",
+    "expected_decision": "APPROVED",
+    "prerequisites": []
+  },
+  {
+    "id": "duplicate-restyled",
+    "filename": "duplicate-restyled.pdf",
+    "title": "Same invoice, restyled",
+    "description": "The same supplier invoice number, date and financial terms appear in two different layouts.",
+    "scenario": "duplicate",
+    "sequence": 2,
+    "download_url": "/api/fixtures/duplicate-restyled/download",
+    "expected_decision": "REJECTED",
+    "prerequisites": []
+  },
+  {
+    "id": "partial-25000",
+    "filename": "partial-25000.pdf",
+    "title": "First valve delivery",
+    "description": "25000.00 INR before tax. Upload in sequence against the INR 100,000.00 purchase order.",
+    "scenario": "partial",
+    "sequence": 1,
+    "download_url": "/api/fixtures/partial-25000/download",
+    "expected_decision": "APPROVED",
+    "prerequisites": []
+  },
+  {
+    "id": "partial-35000",
+    "filename": "partial-35000.pdf",
+    "title": "Second valve delivery",
+    "description": "35000.00 INR before tax. Upload in sequence against the INR 100,000.00 purchase order.",
+    "scenario": "partial",
+    "sequence": 2,
+    "download_url": "/api/fixtures/partial-35000/download",
+    "expected_decision": "APPROVED",
+    "prerequisites": []
+  },
+  {
+    "id": "partial-next-35000",
+    "filename": "partial-next-35000.pdf",
+    "title": "Third valve delivery",
+    "description": "35000.00 INR before tax. Upload in sequence against the INR 100,000.00 purchase order.",
+    "scenario": "partial",
+    "sequence": 3,
+    "download_url": "/api/fixtures/partial-next-35000/download",
+    "expected_decision": "APPROVED",
+    "prerequisites": []
+  },
+  {
+    "id": "partial-overrun",
+    "filename": "partial-overrun.pdf",
+    "title": "Final delivery exceeds balance",
+    "description": "10000.00 INR before tax. Upload in sequence against the INR 100,000.00 purchase order.",
+    "scenario": "partial",
+    "sequence": 4,
+    "download_url": "/api/fixtures/partial-overrun/download",
+    "expected_decision": "REVIEW",
+    "prerequisites": []
+  },
+  {
+    "id": "ambiguous-cartons",
+    "filename": "ambiguous-cartons.pdf",
+    "title": "Cartons with no PO reference",
+    "description": "The vendor has two open carton orders that both fit.",
+    "scenario": "ambiguous_po",
+    "sequence": 1,
+    "download_url": "/api/fixtures/ambiguous-cartons/download",
+    "expected_decision": "REVIEW",
+    "prerequisites": []
+  },
+  {
+    "id": "scan-total-error",
+    "filename": "scan-total-error.pdf",
+    "title": "Scanned calibration with incorrect gross",
+    "description": "Image-only PDF. Printed gross exceeds net plus tax by INR 570.00.",
+    "scenario": "scanned_discrepancy",
+    "sequence": 1,
+    "download_url": "/api/fixtures/scan-total-error/download",
+    "expected_decision": "REVIEW",
+    "prerequisites": []
+  },
+  {
+    "id": "cooling-bundle",
+    "filename": "cooling-bundle.pdf",
+    "title": "Cooling maintenance bundle",
+    "description": "Cooling maintenance bundle.",
+    "scenario": "additional",
+    "sequence": 1,
+    "download_url": "/api/fixtures/cooling-bundle/download",
+    "expected_decision": "APPROVED",
+    "prerequisites": []
+  },
+  {
+    "id": "canvas-folded-tax",
+    "filename": "canvas-folded-tax.pdf",
+    "title": "Canvas with net amounts and inclusive tax",
+    "description": "Canvas with net amounts and inclusive tax.",
+    "scenario": "additional",
+    "sequence": 2,
+    "download_url": "/api/fixtures/canvas-folded-tax/download",
+    "expected_decision": "APPROVED",
+    "prerequisites": []
+  },
+  {
+    "id": "pallet-delivery",
+    "filename": "pallet-delivery.pdf",
+    "title": "Regional pallet delivery",
+    "description": "Regional pallet delivery.",
+    "scenario": "additional",
+    "sequence": 3,
+    "download_url": "/api/fixtures/pallet-delivery/download",
+    "expected_decision": "APPROVED",
+    "prerequisites": []
+  },
+  {
+    "id": "scan-clean",
+    "filename": "scan-clean.pdf",
+    "title": "Scanned office equipment invoice",
+    "description": "Scanned office equipment invoice.",
+    "scenario": "additional",
+    "sequence": 4,
+    "download_url": "/api/fixtures/scan-clean/download",
+    "expected_decision": "APPROVED",
+    "prerequisites": []
+  },
+  {
+    "id": "blocked-seals",
+    "filename": "blocked-seals.pdf",
+    "title": "Hydraulic kits from blocked supplier",
+    "description": "Hydraulic kits from blocked supplier.",
+    "scenario": "additional",
+    "sequence": 5,
+    "download_url": "/api/fixtures/blocked-seals/download",
+    "expected_decision": "REJECTED",
+    "prerequisites": []
+  },
+  {
+    "id": "closed-order",
+    "filename": "closed-order.pdf",
+    "title": "Equipment against closed PO",
+    "description": "Equipment against closed PO.",
+    "scenario": "additional",
+    "sequence": 6,
+    "download_url": "/api/fixtures/closed-order/download",
+    "expected_decision": "REVIEW",
+    "prerequisites": []
+  },
+  {
+    "id": "missing-number",
+    "filename": "missing-number.pdf",
+    "title": "Invoice number omitted",
+    "description": "Invoice number omitted.",
+    "scenario": "additional",
+    "sequence": 7,
+    "download_url": "/api/fixtures/missing-number/download",
+    "expected_decision": "REVIEW",
+    "prerequisites": []
+  },
+  {
+    "id": "wrong-currency",
+    "filename": "wrong-currency.pdf",
+    "title": "Carton invoice presented in USD",
+    "description": "Carton invoice presented in USD.",
+    "scenario": "additional",
+    "sequence": 8,
+    "download_url": "/api/fixtures/wrong-currency/download",
+    "expected_decision": "REVIEW",
+    "prerequisites": []
+  },
+  {
+    "id": "unapproved-vendor",
+    "filename": "unapproved-vendor.pdf",
+    "title": "Unrecognized supplier",
+    "description": "Unrecognized supplier.",
+    "scenario": "additional",
+    "sequence": 9,
+    "download_url": "/api/fixtures/unapproved-vendor/download",
+    "expected_decision": "REVIEW",
+    "prerequisites": []
+  },
+  {
+    "id": "identity-conflict",
+    "filename": "identity-conflict.pdf",
+    "title": "Same invoice number with changed amounts",
+    "description": "Same invoice number with changed amounts.",
+    "scenario": "additional",
+    "sequence": 10,
+    "download_url": "/api/fixtures/identity-conflict/download",
+    "expected_decision": "REVIEW",
+    "prerequisites": [
+      "duplicate-original"
+    ]
+  },
+  {
+    "id": "priced-above-po",
+    "filename": "priced-above-po.pdf",
+    "title": "Calibration above the agreed unit price",
+    "description": "Calibration above the agreed unit price.",
+    "scenario": "additional",
+    "sequence": 11,
+    "download_url": "/api/fixtures/priced-above-po/download",
+    "expected_decision": "REVIEW",
+    "prerequisites": []
+  }
+]

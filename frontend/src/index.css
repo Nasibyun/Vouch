@@ -1,0 +1,159 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Cool Nordic Slate & Ice-Mist Palette */
+  --color-canvas: #e3eaf2;
+  --color-surface: #f4f7fb;
+  --color-subtle: #dce4ee;
+  --color-line: #cbd6e2;
+  --color-line-strong: #b0c0d1;
+  --color-ink: #0f172a;
+  --color-ink-2: #334155;
+  --color-muted: #4e5d73;
+  --color-faint: #74849b;
+
+  /* Cool steel-ocean signal accent */
+  --color-accent: #0369a1;
+  --color-accent-strong: #075985;
+  --color-accent-soft: #e0f2fe;
+
+  /* Semantic (harmonized with cool slate) */
+  --color-ok: #0f766e;
+  --color-ok-soft: #e6f6f3;
+  --color-ok-line: #a7dfd7;
+  --color-warn: #b45309;
+  --color-warn-soft: #fdf4e3;
+  --color-warn-line: #f3d79b;
+  --color-bad: #be123c;
+  --color-bad-soft: #fcebf0;
+  --color-bad-line: #f5bbc9;
+  --color-fail: #881337;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']) {
+    cursor: pointer;
+  }
+}
+
+/* ── Dark mode (Deep Midnight Slate) ───────────────────────── */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --color-canvas: #0b1120;
+    --color-surface: #121c30;
+    --color-subtle: #1a2742;
+    --color-line: #243454;
+    --color-line-strong: #334870;
+    --color-ink: #f1f5f9;
+    --color-ink-2: #cbd5e1;
+    --color-muted: #94a3b8;
+    --color-faint: #64748b;
+
+    --color-accent: #38bdf8;
+    --color-accent-strong: #0ea5e9;
+    --color-accent-soft: #0c2a45;
+
+    --color-ok: #2dd4bf;
+    --color-ok-soft: #072926;
+    --color-ok-line: #115e59;
+    --color-warn: #fbbf24;
+    --color-warn-soft: #271b06;
+    --color-warn-line: #78350f;
+    --color-bad: #fb7185;
+    --color-bad-soft: #2b0b15;
+    --color-bad-line: #881337;
+    --color-fail: #fda4af;
+  }
+}
+
+/* ── Dark mode toggle class (manual override) ──────────────── */
+.dark {
+  --color-canvas: #0b1120;
+  --color-surface: #121c30;
+  --color-subtle: #1a2742;
+  --color-line: #243454;
+  --color-line-strong: #334870;
+  --color-ink: #f1f5f9;
+  --color-ink-2: #cbd5e1;
+  --color-muted: #94a3b8;
+  --color-faint: #64748b;
+
+  --color-accent: #38bdf8;
+  --color-accent-strong: #0ea5e9;
+  --color-accent-soft: #0c2a45;
+
+  --color-ok: #2dd4bf;
+  --color-ok-soft: #072926;
+  --color-ok-line: #115e59;
+  --color-warn: #fbbf24;
+  --color-warn-soft: #271b06;
+  --color-warn-line: #78350f;
+  --color-bad: #fb7185;
+  --color-bad-soft: #2b0b15;
+  --color-bad-line: #881337;
+  --color-fail: #fda4af;
+}
+
+@utility tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Subtle restrained transitions ─────────────────────────── */
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+@utility animate-pulse-dot {
+  animation: pulse-dot 1.4s ease-in-out infinite;
+}
+
+@keyframes fade-in-subtle {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@utility animate-fade-in {
+  animation: fade-in-subtle 0.18s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

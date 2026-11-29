@@ -1,0 +1,8 @@
+*
+!requirements.txt
+!invoiceiq/
+!invoiceiq/**
+!fixtures/
+!fixtures/*.pdf
+!fixtures/manifest.json
+**/__pycache__/

@@ -1,0 +1,489 @@
+{
+  "branch-network": {
+    "decision": "APPROVED",
+    "fields": {
+      "invoice_number": "AP-26-500",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Cobalt Finch Networks",
+      "vendor_identifier": "SUP-003",
+      "po_number": "PO-1044",
+      "currency": "INR",
+      "subtotal": "17600.00",
+      "tax": "3168.00",
+      "grand_total": "20768.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "NET-R",
+          "description": "Branch router installation",
+          "quantity": "2",
+          "unit_price": "8000.00",
+          "amount": "16000.00"
+        },
+        {
+          "sku": "NET-M",
+          "description": "Wall mounting bracket",
+          "quantity": "8",
+          "unit_price": "200.00",
+          "amount": "1600.00"
+        }
+      ]
+    }
+  },
+  "duplicate-original": {
+    "decision": "APPROVED",
+    "fields": {
+      "invoice_number": "JR-2026-071",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Juniper Ridge Industrial Supply",
+      "vendor_identifier": "SUP-001",
+      "po_number": "PO-1041",
+      "currency": "INR",
+      "subtotal": "12000.00",
+      "tax": "2160.00",
+      "grand_total": "14160.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "VLV-40",
+          "description": "Stainless isolation valve DN40",
+          "quantity": "12",
+          "unit_price": "1000.00",
+          "amount": "12000.00"
+        }
+      ]
+    }
+  },
+  "duplicate-restyled": {
+    "decision": "REJECTED",
+    "fields": {
+      "invoice_number": "JR-2026-071",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Juniper Ridge Industrial Supply",
+      "vendor_identifier": "SUP-001",
+      "po_number": "PO-1041",
+      "currency": "INR",
+      "subtotal": "12000.00",
+      "tax": "2160.00",
+      "grand_total": "14160.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "VLV-40",
+          "description": "Stainless isolation valve DN40",
+          "quantity": "12",
+          "unit_price": "1000.00",
+          "amount": "12000.00"
+        }
+      ]
+    }
+  },
+  "partial-25000": {
+    "decision": "APPROVED",
+    "fields": {
+      "invoice_number": "AP-26-503",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Juniper Ridge Industrial Supply",
+      "vendor_identifier": "SUP-001",
+      "po_number": "PO-1040",
+      "currency": "INR",
+      "subtotal": "25000.00",
+      "tax": "4500.00",
+      "grand_total": "29500.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "VLV-40",
+          "description": "Stainless isolation valve DN40",
+          "quantity": "25",
+          "unit_price": "1000.00",
+          "amount": "25000.00"
+        }
+      ]
+    }
+  },
+  "partial-35000": {
+    "decision": "APPROVED",
+    "fields": {
+      "invoice_number": "AP-26-504",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Juniper Ridge Industrial Supply",
+      "vendor_identifier": "SUP-001",
+      "po_number": "PO-1040",
+      "currency": "INR",
+      "subtotal": "35000.00",
+      "tax": "6300.00",
+      "grand_total": "41300.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "VLV-40",
+          "description": "Stainless isolation valve DN40",
+          "quantity": "35",
+          "unit_price": "1000.00",
+          "amount": "35000.00"
+        }
+      ]
+    }
+  },
+  "partial-next-35000": {
+    "decision": "APPROVED",
+    "fields": {
+      "invoice_number": "AP-26-505",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Juniper Ridge Industrial Supply",
+      "vendor_identifier": "SUP-001",
+      "po_number": "PO-1040",
+      "currency": "INR",
+      "subtotal": "35000.00",
+      "tax": "6300.00",
+      "grand_total": "41300.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "VLV-40",
+          "description": "Stainless isolation valve DN40",
+          "quantity": "35",
+          "unit_price": "1000.00",
+          "amount": "35000.00"
+        }
+      ]
+    }
+  },
+  "partial-overrun": {
+    "decision": "REVIEW",
+    "fields": {
+      "invoice_number": "AP-26-506",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Juniper Ridge Industrial Supply",
+      "vendor_identifier": "SUP-001",
+      "po_number": "PO-1040",
+      "currency": "INR",
+      "subtotal": "10000.00",
+      "tax": "1800.00",
+      "grand_total": "11800.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "VLV-40",
+          "description": "Stainless isolation valve DN40",
+          "quantity": "10",
+          "unit_price": "1000.00",
+          "amount": "10000.00"
+        }
+      ]
+    }
+  },
+  "ambiguous-cartons": {
+    "decision": "REVIEW",
+    "fields": {
+      "invoice_number": "AP-26-507",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Meridian Bay Packaging",
+      "vendor_identifier": "SUP-002",
+      "po_number": null,
+      "currency": "INR",
+      "subtotal": "5000.00",
+      "tax": "900.00",
+      "grand_total": "5900.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "PK-24",
+          "description": "Double wall carton pack",
+          "quantity": "20",
+          "unit_price": "250.00",
+          "amount": "5000.00"
+        }
+      ]
+    }
+  },
+  "scan-total-error": {
+    "decision": "REVIEW",
+    "fields": {
+      "invoice_number": "AP-26-508",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Red Dune Calibration",
+      "vendor_identifier": "SUP-005",
+      "po_number": "PO-1048",
+      "currency": "INR",
+      "subtotal": "9000.00",
+      "tax": "1620.00",
+      "grand_total": "11190.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "CAL-P",
+          "description": "Pressure gauge calibration",
+          "quantity": "6",
+          "unit_price": "1500.00",
+          "amount": "9000.00"
+        }
+      ]
+    }
+  },
+  "cooling-bundle": {
+    "decision": "APPROVED",
+    "fields": {
+      "invoice_number": "AP-26-509",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Asterline Facility Services",
+      "vendor_identifier": "SUP-004",
+      "po_number": "PO-1046",
+      "currency": "INR",
+      "subtotal": "25000.00",
+      "tax": "4500.00",
+      "grand_total": "29500.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "FAC-B",
+          "description": "Quarterly cooling maintenance bundle",
+          "quantity": "2",
+          "unit_price": "12500.00",
+          "amount": "25000.00"
+        }
+      ]
+    }
+  },
+  "canvas-folded-tax": {
+    "decision": "APPROVED",
+    "fields": {
+      "invoice_number": "AP-26-510",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Orchard Loom Textiles",
+      "vendor_identifier": "SUP-006",
+      "po_number": "PO-1050",
+      "currency": "INR",
+      "subtotal": "16000.00",
+      "tax": "2880.00",
+      "grand_total": "18880.00",
+      "tax_basis": "inclusive_net_shown",
+      "line_items": [
+        {
+          "sku": "TXT-C",
+          "description": "Cotton canvas roll",
+          "quantity": "4",
+          "unit_price": "4000.00",
+          "amount": "16000.00"
+        }
+      ]
+    }
+  },
+  "pallet-delivery": {
+    "decision": "APPROVED",
+    "fields": {
+      "invoice_number": "AP-26-511",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Harbor Kite Logistics",
+      "vendor_identifier": "SUP-007",
+      "po_number": "PO-1052",
+      "currency": "INR",
+      "subtotal": "19800.00",
+      "tax": "3564.00",
+      "grand_total": "23364.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "LOG-P",
+          "description": "Regional pallet delivery",
+          "quantity": "9",
+          "unit_price": "2200.00",
+          "amount": "19800.00"
+        }
+      ]
+    }
+  },
+  "scan-clean": {
+    "decision": "APPROVED",
+    "fields": {
+      "invoice_number": "AP-26-512",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Slate Fern Office Systems",
+      "vendor_identifier": "SUP-008",
+      "po_number": "PO-1054",
+      "currency": "INR",
+      "subtotal": "36000.00",
+      "tax": "6480.00",
+      "grand_total": "42480.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "OFF-S",
+          "description": "Network scanner",
+          "quantity": "3",
+          "unit_price": "12000.00",
+          "amount": "36000.00"
+        }
+      ]
+    }
+  },
+  "blocked-seals": {
+    "decision": "REJECTED",
+    "fields": {
+      "invoice_number": "AP-26-513",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Copper Vale Trade",
+      "vendor_identifier": "SUP-009",
+      "po_number": "PO-1056",
+      "currency": "INR",
+      "subtotal": "4500.00",
+      "tax": "810.00",
+      "grand_total": "5310.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "TRD-K",
+          "description": "Hydraulic seal kit",
+          "quantity": "6",
+          "unit_price": "750.00",
+          "amount": "4500.00"
+        }
+      ]
+    }
+  },
+  "closed-order": {
+    "decision": "REVIEW",
+    "fields": {
+      "invoice_number": "AP-26-514",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Slate Fern Office Systems",
+      "vendor_identifier": "SUP-008",
+      "po_number": "PO-1055",
+      "currency": "INR",
+      "subtotal": "24000.00",
+      "tax": "4320.00",
+      "grand_total": "28320.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "OFF-S",
+          "description": "Network scanner",
+          "quantity": "2",
+          "unit_price": "12000.00",
+          "amount": "24000.00"
+        }
+      ]
+    }
+  },
+  "missing-number": {
+    "decision": "REVIEW",
+    "fields": {
+      "invoice_number": null,
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Orchard Loom Textiles",
+      "vendor_identifier": "SUP-006",
+      "po_number": "PO-1051",
+      "currency": "INR",
+      "subtotal": "16000.00",
+      "tax": "2880.00",
+      "grand_total": "18880.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "TXT-C",
+          "description": "Cotton canvas roll",
+          "quantity": "4",
+          "unit_price": "4000.00",
+          "amount": "16000.00"
+        }
+      ]
+    }
+  },
+  "wrong-currency": {
+    "decision": "REVIEW",
+    "fields": {
+      "invoice_number": "AP-26-516",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Meridian Bay Packaging",
+      "vendor_identifier": "SUP-002",
+      "po_number": "PO-1043",
+      "currency": "USD",
+      "subtotal": "1000.00",
+      "tax": "180.00",
+      "grand_total": "1180.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "PK-24",
+          "description": "Double wall carton pack",
+          "quantity": "4",
+          "unit_price": "250.00",
+          "amount": "1000.00"
+        }
+      ]
+    }
+  },
+  "unapproved-vendor": {
+    "decision": "REVIEW",
+    "fields": {
+      "invoice_number": "AP-26-517",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Windlass Grove Inspection",
+      "vendor_identifier": "SUP-999",
+      "po_number": "PO-1049",
+      "currency": "INR",
+      "subtotal": "6000.00",
+      "tax": "1080.00",
+      "grand_total": "7080.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "CAL-P",
+          "description": "Pressure gauge calibration",
+          "quantity": "4",
+          "unit_price": "1500.00",
+          "amount": "6000.00"
+        }
+      ]
+    }
+  },
+  "identity-conflict": {
+    "decision": "REVIEW",
+    "fields": {
+      "invoice_number": "JR-2026-071",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Juniper Ridge Industrial Supply",
+      "vendor_identifier": "SUP-001",
+      "po_number": "PO-1041",
+      "currency": "INR",
+      "subtotal": "11000.00",
+      "tax": "1980.00",
+      "grand_total": "12980.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "VLV-40",
+          "description": "Stainless isolation valve DN40",
+          "quantity": "11",
+          "unit_price": "1000.00",
+          "amount": "11000.00"
+        }
+      ]
+    }
+  },
+  "priced-above-po": {
+    "decision": "REVIEW",
+    "fields": {
+      "invoice_number": "AP-26-519",
+      "invoice_date": "2026-07-14",
+      "vendor_name": "Red Dune Calibration",
+      "vendor_identifier": "SUP-005",
+      "po_number": "PO-1049",
+      "currency": "INR",
+      "subtotal": "8000.00",
+      "tax": "1440.00",
+      "grand_total": "9440.00",
+      "tax_basis": "exclusive",
+      "line_items": [
+        {
+          "sku": "CAL-P",
+          "description": "Pressure gauge calibration",
+          "quantity": "5",
+          "unit_price": "1600.00",
+          "amount": "8000.00"
+        }
+      ]
+    }
+  }
+}
